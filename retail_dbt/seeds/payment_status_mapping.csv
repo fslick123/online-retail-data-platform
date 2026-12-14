@@ -1,0 +1,5 @@
+payment_status,reporting_category,successful_payment
+successful,Successful,TRUE
+pending,Pending,FALSE
+failed,Failed,FALSE
+refunded,Refunded,FALSE
